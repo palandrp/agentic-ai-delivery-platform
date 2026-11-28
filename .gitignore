@@ -1,0 +1,42 @@
+# Local Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Local configuration, credentials and diagnostics
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+*.p12
+*.log
+.local/
+artifacts/
+
+# Terraform local state and potentially sensitive variables/plans
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+!*.example.tfvars
+*.tfplan
+*.plan
+crash.log
+# Commit .terraform.lock.hcl when Terraform is introduced.
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+# Deny by default; P1/P2 will explicitly allow runtime inputs.
+**
+!pyproject.toml
+!uv.lock
+!.python-version

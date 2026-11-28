@@ -1,0 +1,11 @@
+[project]
+name = "agentic-ai-delivery-platform"
+version = "0.0.0"
+description = "Production-oriented delivery lab for AI agents on AWS Bedrock AgentCore"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+dependencies = []
+
+[tool.uv]
+package = false
